@@ -1,0 +1,35 @@
+# environments
+venv/
+.venv/
+env/
+nvidia/
+conda-env/
+# secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+credentials*
+secrets*
+.streamlit/secrets.toml
+# caches and build output
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+# local vector stores and databases
+chroma_db/
+chroma/
+faiss_index/
+*.faiss
+*.sqlite3
+*.db
+# OS and editors
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+crewai
+crewai_tools
+python-dotenv
+langchain-nvidia-ai-endpoints
+openai
+
